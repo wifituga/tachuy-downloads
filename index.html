@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0b0d" />
+    <meta
+      name="description"
+      content="Descarga oficial de Tachuy, analizador forense de la Papelera de Reciclaje de Windows, by wifituga."
+    />
+    <meta name="author" content="wifituga" />
+    <link rel="canonical" href="https://wifituga.github.io/tachuy-downloads/" />
+    <link rel="icon" href="assets/tachuy-mark.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tachuy" />
+    <meta property="og:title" content="Tachuy — descargas oficiales" />
+    <meta
+      property="og:description"
+      content="Analizador forense de la Papelera de Reciclaje de Windows — by wifituga."
+    />
+    <meta
+      property="og:url"
+      content="https://wifituga.github.io/tachuy-downloads/"
+    />
+    <title>Tachuy — descargas oficiales | by wifituga</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#descarga">Saltar a descargas</a>
+
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Tachuy, inicio">
+        <img src="assets/tachuy-mark.svg" alt="" width="34" height="34" />
+        <span class="brand-copy"><b>TACHUY</b><small>by wifituga</small></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#descarga">DESCARGAR</a>
+        <a href="#integridad">VERIFICAR</a>
+        <a href="https://wifituga.github.io/" rel="me">MÁS HERRAMIENTAS ↗</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-mark">
+          <img src="assets/tachuy-mark.svg" alt="" width="152" height="152" />
+        </div>
+        <div class="hero-copy">
+          <div class="kicker">
+            <span class="status-dot"></span> WINDOWS / $I·$R / FORENSICS
+          </div>
+          <h1 id="hero-title">
+            RECUPERA.<br />CORRELACIONA.<br /><span>DOCUMENTA.</span>
+          </h1>
+          <p>
+            Tachuy analiza los artefactos de la Papelera de Reciclaje de
+            Windows ($I, $R, INFO2), correlaciona metadato y contenido, y
+            genera reportes reproducibles sin tocar la evidencia original.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#descarga"
+              >DESCARGAR TACHUY ↓</a
+            >
+            <span id="hero-version" class="version-label" aria-live="polite"
+              >CARGANDO VERSIÓN…</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="manifesto" aria-label="Principios de Tachuy">
+        <span>01 / EVIDENCIA ORIGINAL SOLO LECTURA</span>
+        <span>02 / SHA-256 EN CADA ARTEFACTO</span>
+        <span>03 / NUNCA INVENTA FECHA NI RUTA</span>
+      </section>
+
+      <section
+        id="descarga"
+        class="section download-section"
+        aria-labelledby="download-title"
+      >
+        <div class="section-heading">
+          <p class="section-index">[ 01 ]</p>
+          <div>
+            <p class="eyebrow">ÚLTIMA VERSIÓN ESTABLE</p>
+            <h2 id="download-title">DESCARGA OFICIAL</h2>
+          </div>
+          <div class="release-meta">
+            <b id="release-version">—</b>
+            <span id="release-date">Consultando release…</span>
+          </div>
+        </div>
+
+        <div
+          id="download-grid"
+          class="download-grid"
+          aria-live="polite"
+          aria-busy="true"
+        >
+          <div class="loading-card">CARGANDO DESCARGAS…</div>
+        </div>
+
+        <noscript>
+          <p class="fallback">
+            JavaScript está desactivado.
+            <a
+              href="https://github.com/wifituga/tachuy-downloads/releases/latest"
+              >Abre la release más reciente.</a
+            >
+          </p>
+        </noscript>
+      </section>
+
+      <section
+        id="integridad"
+        class="section integrity-section"
+        aria-labelledby="integrity-title"
+      >
+        <div class="section-heading compact">
+          <p class="section-index">[ 02 ]</p>
+          <div>
+            <p class="eyebrow">ANTES DE EJECUTAR</p>
+            <h2 id="integrity-title">VERIFICA LA INTEGRIDAD</h2>
+          </div>
+        </div>
+        <div class="integrity-grid">
+          <article>
+            <span class="pixel-icon">#</span>
+            <h3>SHA-256</h3>
+            <p>
+              Compara el hash del ejecutable con el valor publicado junto al
+              archivo.
+            </p>
+            <code>Get-FileHash .\Tachuy.exe -Algorithm SHA256</code>
+          </article>
+          <article>
+            <span class="pixel-icon">!</span>
+            <h3>SIN FIRMA DE CÓDIGO</h3>
+            <p>
+              Este ejecutable aún no está firmado digitalmente. Windows
+              SmartScreen puede advertirlo — verifica el hash antes de
+              ejecutar.
+            </p>
+          </article>
+          <article>
+            <span class="pixel-icon">✓</span>
+            <h3>CONTEXTO FORENSE</h3>
+            <p>
+              Tachuy es una herramienta de apoyo. Sus resultados requieren
+              revisión profesional.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="footer-brand" href="https://wifituga.github.io/">
+        <img src="assets/tachuy-mark.svg" alt="" width="42" height="42" />
+        <div><b>TACHUY</b><span>by wifituga</span></div>
+      </a>
+      <p>© 2026 wifituga · DESCARGAS OFICIALES</p>
+      <a
+        href="https://github.com/wifituga/tachuy-downloads/releases/latest"
+        rel="noopener"
+        >RELEASE ACTUAL ↗</a
+      >
+    </footer>
+  </body>
+</html>
