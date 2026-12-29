@@ -1,13 +1,24 @@
 # Tachuy — descargas oficiales
 
-Página de descarga pública para [Tachuy](https://github.com/wifituga/Tachuy), analizador
-forense de la Papelera de Reciclaje de Windows ($I, $R, INFO2), by wifituga.
+Sitio público de descargas de **Tachuy**, analizador forense de la Papelera de reciclaje de Windows, by **wifituga**.
 
-Sitio publicado en https://wifituga.github.io/tachuy-downloads/ vía GitHub Pages, sirviendo los
-archivos estáticos de este repositorio directamente (sin build step).
+- Portal de herramientas: https://wifituga.github.io/
+- Web: https://wifituga.github.io/tachuy-downloads/
+- Release actual: https://github.com/wifituga/tachuy-downloads/releases/latest
 
-Las descargas se obtienen dinámicamente desde la [última release](https://github.com/wifituga/tachuy-downloads/releases/latest)
-de este mismo repositorio (`app.js` consulta la API de GitHub).
+Este repositorio aloja la página y los ejecutables publicados.
 
-El código fuente de Tachuy vive en un repositorio privado; este repo solo aloja la página de
-descarga y los binarios publicados.
+## Cómo está hecha la página
+
+HTML, CSS y JavaScript sin dependencias ni compilación. No hay que editarla al publicar una versión:
+
+- La versión, la fecha, el tamaño y las huellas salen de la API de GitHub.
+- Los botones descargan siempre la última release. Los archivos deben llamarse `Tachuy.exe` y `Tachuy.Cli.exe`.
+- El comprobador calcula la huella del programa en el navegador y la compara con todas las versiones publicadas.
+- Al cambiar `styles.css` o `app.js`, sube el número `?v=` con el que los enlaza `index.html`.
+
+El registro `$I` de la portada es inventado, pero válido: Tachuy lo lee y obtiene los mismos valores. No uses archivos de un caso.
+
+Tipografías: Atkinson Hyperlegible Next y Mono, con licencia SIL Open Font License 1.1.
+
+© 2026 wifituga.
