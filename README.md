@@ -1,26 +1,7 @@
-# Tachuy — descargas oficiales
+# Tachuy: descargas
 
-Sitio público de descargas de **Tachuy**, analizador forense de la Papelera de reciclaje de Windows, by **wifituga**.
+La página de **Tachuy** está en https://nonebyte.com/tachuy/ y se edita en el repositorio [nonebyte](https://github.com/wifituga/nonebyte), carpeta `tachuy/`. La dirección anterior, https://wifituga.github.io/tachuy-downloads/, redirige ahí.
 
-- NoneByte: https://wifituga.github.io/nonebyte/
-- Web: https://wifituga.github.io/tachuy-downloads/
-- Release actual: https://github.com/wifituga/tachuy-downloads/releases/latest
-
-Este repositorio aloja la página y los ejecutables publicados.
-
-## Cómo está hecha la página
-
-HTML, CSS y JavaScript sin dependencias ni compilación. No hay que editarla al publicar una versión:
-
-- La versión, la fecha, el tamaño y las huellas salen de la API de GitHub.
-- Los botones descargan siempre la última release. Los archivos deben llamarse `Tachuy.exe` y `Tachuy.Cli.exe`.
-- El comprobador calcula la huella del programa en el navegador y la compara con todas las versiones publicadas.
-- Al cambiar `styles.css` o `app.js`, sube el número `?v=` con el que los enlaza `index.html`.
-
-El registro `$I` de la portada es inventado, pero válido: Tachuy lo lee y obtiene los mismos valores. No uses archivos de un caso.
-
-Tipografías: Funnel Display y NoneByte Pixel, una versión en píxeles derivada de ella. Las dos con licencia SIL Open Font License 1.1.
-
-Comparte el estilo de NoneByte. `pixeles.js` dibuja las franjas entre secciones.
+Este repositorio sigue en uso: los programas se publican en [Releases](https://github.com/wifituga/tachuy-downloads/releases). Los archivos deben llamarse `Tachuy.exe` y `Tachuy.Cli.exe`, porque la página enlaza a esos nombres.
 
 © 2026 wifituga.
