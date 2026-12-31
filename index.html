@@ -9,8 +9,8 @@
       content="Descarga oficial de Tachuy. Une los archivos $I y $R de la Papelera de reciclaje de Windows y muestra el nombre, la ruta original y la fecha de eliminación."
     />
     <meta name="author" content="wifituga" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#6b2a16" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#c8b4ff" />
     <link rel="canonical" href="https://wifituga.github.io/tachuy-downloads/" />
     <link rel="icon" href="assets/tachuy-mark.svg" type="image/svg+xml" />
 
@@ -35,20 +35,16 @@
     />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <link
-      rel="preload"
-      href="assets/fonts/atkinson-next.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link rel="stylesheet" href="styles.css?v=2" />
-    <script src="app.js?v=2" defer></script>
+    <link rel="preload" href="assets/fonts/funnel.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=3" />
+    <script src="app.js?v=3" defer></script>
+    <script src="pixeles.js?v=1" defer></script>
   </head>
   <body>
     <a class="salto" href="#descarga">Saltar a la descarga</a>
 
-    <header class="cabecera">
+    <header class="cabecera lila">
       <a class="marca" href="#inicio">
         <img src="assets/tachuy-mark.svg" alt="" width="34" height="34" />
         <span>Tachuy</span>
@@ -63,9 +59,10 @@
     </header>
 
     <main id="inicio">
-      <section class="portada" aria-labelledby="titulo">
+      <section class="portada lila" aria-labelledby="titulo">
         <div class="portada-texto">
-          <h1 id="titulo">Lee lo que quedó en la Papelera</h1>
+          <h1 id="titulo">Lee lo que quedó en la <span class="px">Papelera</span></h1>
+          <div>
           <p>
             Tachuy une cada archivo eliminado con el registro que dejó Windows y
             muestra su nombre, su ruta original y cuándo se eliminó.
@@ -82,9 +79,11 @@
             Para Windows 10 y 11 de 64 bits. Es un solo archivo: se abre sin
             instalar nada.
           </p>
+          </div>
         </div>
 
-        <figure class="registro">
+        <figure>
+          <div class="registro">
           <div class="par">
             <span><b>$I<mark>K7Q2ZD</mark>.docx</b>El registro, abierto abajo</span>
             <span><b>$R<mark>K7Q2ZD</mark>.docx</b>El contenido del archivo</span>
@@ -121,6 +120,7 @@
             </div>
           </div>
           <p id="explica" class="explica" role="status">Windows cuenta el tiempo en pasos de 100 nanosegundos desde el año 1601. Tachuy convierte estos ocho bytes en una fecha en UTC.</p>
+          </div>
           <figcaption>
             Archivo inventado, con la estructura real de un $I de Windows 11. Pulsa un
             campo para ver sus bytes.
@@ -128,7 +128,8 @@
         </figure>
       </section>
 
-      <section id="lee" class="banda" aria-labelledby="lee-t">
+      <section id="lee" class="banda papel" aria-labelledby="lee-t">
+        <canvas class="borde" data-color="lila" aria-hidden="true"></canvas>
         <h2 id="lee-t">Qué sabe leer</h2>
         <dl class="fuentes">
           <div>
@@ -176,7 +177,8 @@
         </dl>
       </section>
 
-      <section id="uniones" class="banda banda-alta" aria-labelledby="uniones-t">
+      <section id="uniones" class="banda ciruela" aria-labelledby="uniones-t">
+        <canvas class="borde" data-color="papel" aria-hidden="true"></canvas>
         <h2 id="uniones-t">Une las dos mitades de cada archivo</h2>
         <p class="entrada">
           Al eliminar un archivo, Windows lo guarda con un código y anota aparte de dónde
@@ -213,7 +215,8 @@
         </ul>
       </section>
 
-      <section id="trabajo" class="banda banda-lado" aria-labelledby="trabajo-t">
+      <section id="trabajo" class="banda banda-lado papel" aria-labelledby="trabajo-t">
+        <canvas class="borde" data-color="ciruela" aria-hidden="true"></canvas>
         <h2 id="trabajo-t">De la carpeta al informe</h2>
         <dl class="tareas">
           <div>
@@ -254,7 +257,8 @@
         </dl>
       </section>
 
-      <section id="consola" class="banda consola" aria-labelledby="consola-t">
+      <section id="consola" class="banda consola naranja" aria-labelledby="consola-t">
+        <canvas class="borde" data-color="papel" aria-hidden="true"></canvas>
         <div>
           <h2 id="consola-t">También desde la consola</h2>
           <p>
@@ -268,7 +272,8 @@
   --export xlsx --out papelera.xlsx</code></pre>
       </section>
 
-      <section id="descarga" class="banda descarga" aria-labelledby="descarga-t">
+      <section id="descarga" class="banda descarga ciruela" aria-labelledby="descarga-t">
+        <canvas class="borde" data-color="naranja" aria-hidden="true"></canvas>
         <div class="descarga-cabeza">
           <h2 id="descarga-t">Descargar Tachuy <span data-version></span></h2>
           <p id="fecha">Última versión publicada</p>
@@ -338,16 +343,19 @@
       </section>
     </main>
 
-    <footer class="pie">
-      <a class="marca" href="/">
-        <img src="assets/tortuga.svg" alt="" width="40" height="32" />
-        <span>wifituga</span>
-      </a>
-      <p>© 2026 wifituga. Descargas oficiales de Tachuy.</p>
-      <nav aria-label="Enlaces del pie">
-        <a href="/">Más herramientas</a>
-        <a href="https://github.com/wifituga/tachuy-downloads/releases">GitHub</a>
-      </nav>
+    <footer class="pie naranja">
+      <canvas class="borde" data-color="ciruela" aria-hidden="true"></canvas>
+      <div class="pie-linea">
+        <a class="marca" href="/nonebyte/">
+          <img src="assets/tortuga.svg" alt="" width="40" height="32" />
+          <span>None<span class="px">Byte</span></span>
+        </a>
+        <p>© 2026 wifituga. Descargas oficiales de Tachuy.</p>
+        <nav aria-label="Enlaces del pie">
+          <a href="/">Más herramientas</a>
+          <a href="https://github.com/wifituga/tachuy-downloads/releases">GitHub</a>
+        </nav>
+      </div>
     </footer>
   </body>
 </html>
